@@ -1,0 +1,28 @@
+name: feature_real_estate_app
+description: A minimal Flutter UI scaffold (feature-wise, Clean Architecture) using GetX.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  google_fonts: ^6.2.1
+  readmore: ^3.0.0
+  photo_view: ^0.15.0
+  cached_network_image: ^3.4.1
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+  flutter_zoom_drawer: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
